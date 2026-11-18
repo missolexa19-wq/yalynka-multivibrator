@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "filename": "yalynka.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "302c0d11-bfe5-49d1-9e3e-c7063e03eef0",
+      "Root"
+    ]
+  ],
+  "boards": [],
+  "text_variables": {},
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  }
+}
