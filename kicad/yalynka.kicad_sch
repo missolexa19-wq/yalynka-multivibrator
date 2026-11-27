@@ -1,358 +1,4059 @@
-(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
- (uuid "302c0d11-bfe5-49d1-9e3e-c7063e03eef0")
- (paper "A4")
- (title_block (title "Ялинка на мультивібраторі") (date "2026-11-18") (rev "1.0") (company "Курс: створення власного пристрою") (comment 1 "Розробила: Гладишкевич Олександра") (comment 2 "Група: Б-174-23-1-СУ"))
- (lib_symbols (symbol "yalynka:R" (pin_numbers hide) (pin_names (offset 0) hide) (exclude_from_sim no) (in_bom yes) (on_board yes)
-  (property "Reference" "R" (at 2.54 1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "R" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "R_0_1" (rectangle (start -1.016 -2.54) (end 1.016 2.54) (stroke (width 0.254) (type default)) (fill (type none))))
-  (symbol "R_1_1" (pin passive line (at 0 3.81 270) (length 1.27) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))))) (symbol "yalynka:C_Pol" (pin_numbers hide) (pin_names (offset 0) hide) (exclude_from_sim no) (in_bom yes) (on_board yes)
-  (property "Reference" "C" (at 2.54 1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "C_Pol" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "C_Pol_0_1" (polyline (pts (xy -2.032 0.762) (xy 2.032 0.762)) (stroke (width 0.508) (type default)) (fill (type none))) (rectangle (start -2.032 -0.254) (end 2.032 -0.762) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.524 2.286) (xy -0.508 2.286)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.016 2.794) (xy -1.016 1.778)) (stroke (width 0.254) (type default)) (fill (type none))))
-  (symbol "C_Pol_1_1" (pin passive line (at 0 3.81 270) (length 3.048) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 3.048) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))))) (symbol "yalynka:LED" (pin_numbers hide) (pin_names (offset 0) hide) (exclude_from_sim no) (in_bom yes) (on_board yes)
-  (property "Reference" "D" (at 2.54 1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "LED" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "LED_0_1" (polyline (pts (xy -1.27 1.27) (xy 1.27 1.27) (xy 0 -1.27) (xy -1.27 1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.27 -1.27) (xy 1.27 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 1.778 0) (xy 3.048 1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 1.778 -1.016) (xy 3.048 0.254)) (stroke (width 0.254) (type default)) (fill (type none))))
-  (symbol "LED_1_1" (pin passive line (at 0 3.81 270) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))))) (symbol "yalynka:Q_NPN_CBE" (pin_numbers hide) (pin_names (offset 0) hide) (exclude_from_sim no) (in_bom yes) (on_board yes)
-  (property "Reference" "Q" (at 5.08 1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "Q_NPN_CBE" (at 5.08 -1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "Q_NPN_CBE_0_1" (circle (center 1.27 0) (radius 2.8194) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0.635 1.905) (xy 0.635 -1.905)) (stroke (width 0.508) (type default)) (fill (type none))) (polyline (pts (xy 0.635 0.635) (xy 2.54 2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0.635 -0.635) (xy 2.54 -2.54)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 1.524 -1.778) (xy 2.032 -2.286) (xy 1.27 -2.286) (xy 1.524 -1.778)) (stroke (width 0.254) (type default)) (fill (type outline))))
-  (symbol "Q_NPN_CBE_1_1" (pin passive line (at 2.54 5.08 270) (length 2.54) (name "C" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -5.08 0 0) (length 5.715) (name "B" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 2.54 -5.08 90) (length 2.54) (name "E" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))))) (symbol "yalynka:SW_SPST" (pin_numbers hide) (pin_names (offset 0) hide) (exclude_from_sim no) (in_bom yes) (on_board yes)
-  (property "Reference" "SW" (at 2.54 1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "SW_SPST" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "SW_SPST_0_1" (circle (center 0 2.032) (radius 0.508) (stroke (width 0.254) (type default)) (fill (type none))) (circle (center 0 -2.032) (radius 0.508) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0.381 -1.651) (xy 1.778 2.032)) (stroke (width 0.254) (type default)) (fill (type none))))
-  (symbol "SW_SPST_1_1" (pin passive line (at 0 5.08 270) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -5.08 90) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))))) (symbol "yalynka:USB_C_Power" (pin_numbers hide)  (exclude_from_sim no) (in_bom yes) (on_board yes)
-  (property "Reference" "J" (at -5.08 6.35 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "USB_C_Power" (at -5.08 -8.89 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "USB_C_Power_0_1" (rectangle (start -5.08 5.08) (end 5.08 -7.62) (stroke (width 0.254) (type default)) (fill (type background))))
-  (symbol "USB_C_Power_1_1" (pin power_out line (at 7.62 2.54 180) (length 2.54) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "A4" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 0 180) (length 2.54) (name "CC1" (effects (font (size 1.27 1.27)))) (number "A5" (effects (font (size 1.27 1.27))))) (pin passive line (at 7.62 -2.54 180) (length 2.54) (name "CC2" (effects (font (size 1.27 1.27)))) (number "B5" (effects (font (size 1.27 1.27))))) (pin power_out line (at 0 -10.16 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "A1" (effects (font (size 1.27 1.27))))))))
- (symbol (lib_id "yalynka:USB_C_Power") (at 30.48 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a744e6f7-fb61-4108-96b2-46ed52d8c366")
-  (property "Reference" "J1" (at 34.29 59.69 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "USB Type-C (power)" (at 34.29 62.230000000000004 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P" (at 30.48 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 30.48 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 30.48 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "A4" (uuid "021c8be7-4945-4438-8be0-e5f3b56951ed")) (pin "A5" (uuid "c47b4274-6ce9-4bc9-bded-0644f794902d")) (pin "B5" (uuid "04165b46-597a-41bd-a053-fcb8a36ecf1f")) (pin "A1" (uuid "de57f9db-5f37-427c-8037-29dd8d0dc96c"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "J1") (unit 1)))))
-(wire (pts (xy 38.1 58.42) (xy 40.64 58.42)) (stroke (width 0) (type default)) (uuid "e8cd1bda-ded0-4941-a028-aa0eb8c2c69b"))
-(label "VBUS" (at 40.64 58.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f391865a-dd0c-4b6a-a213-90ed18d27dd5"))
-(wire (pts (xy 38.1 60.96) (xy 40.64 60.96)) (stroke (width 0) (type default)) (uuid "0a899ebf-9227-44f3-a079-dd5a8b803b2a"))
-(label "CC1" (at 40.64 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4bf51d22-7f36-467d-b9cf-4e39d6e49b4b"))
-(wire (pts (xy 38.1 63.5) (xy 40.64 63.5)) (stroke (width 0) (type default)) (uuid "c4b5609b-fde4-49a6-ba5a-720280c6c0f6"))
-(label "CC2" (at 40.64 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a677244d-6f89-4084-a9e7-3b9d32e7307e"))
-(wire (pts (xy 30.48 71.12) (xy 30.48 73.66)) (stroke (width 0) (type default)) (uuid "ff6d1b2e-f6f8-44c2-8793-17c4a3ff093a"))
-(label "GND" (at 30.48 73.66 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8165d72c-53ba-40a2-b9cc-724177661b34"))
-(symbol (lib_id "yalynka:SW_SPST") (at 50.8 40.64 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2a523f40-5cd0-4fb7-814f-506cb9325cc1")
-  (property "Reference" "SW1" (at 54.61 39.37 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "ON/OFF" (at 54.61 41.910000000000004 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Button_Switch_THT:SW_Slide_1P2T_CK_OS102011MS2Q" (at 50.8 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 50.8 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 50.8 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "e98f26af-f1fe-485c-84ef-9a6cee8bc654")) (pin "2" (uuid "149aa7e0-0dd9-4fff-a3aa-a442f9d21dd9"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "SW1") (unit 1)))))
-(wire (pts (xy 50.8 35.56) (xy 50.8 33.02)) (stroke (width 0) (type default)) (uuid "2e2a7579-422c-4098-a421-a7793288dc7d"))
-(label "VBUS" (at 50.8 33.02 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0de85366-d7bb-4585-b945-a7452cefb544"))
-(wire (pts (xy 50.8 45.72) (xy 50.8 48.26)) (stroke (width 0) (type default)) (uuid "a1780558-7c5e-4694-ba34-85b9d3837e1a"))
-(label "+5V" (at 50.8 48.26 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "180ec999-93ae-4ce1-94fb-79c8b75300a2"))
-(symbol (lib_id "yalynka:R") (at 50.8 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c3a55cf4-42b6-4568-931d-d014e6e8db65")
-  (property "Reference" "R1" (at 54.61 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "5.1k" (at 54.61 77.47 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 50.8 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 50.8 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 50.8 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "fcb25b9d-ac13-4c75-a748-2c4f718d5fca")) (pin "2" (uuid "d61f289f-26e7-4a8d-8374-984321fcb3fb"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R1") (unit 1)))))
-(wire (pts (xy 50.8 72.39) (xy 50.8 69.85)) (stroke (width 0) (type default)) (uuid "bcb98625-00ba-4e2c-b677-d5c46d69b108"))
-(label "CC1" (at 50.8 69.85 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9fbf3bcf-7562-4445-939a-8fc48b5e78f0"))
-(wire (pts (xy 50.8 80.01) (xy 50.8 82.55)) (stroke (width 0) (type default)) (uuid "d47b4968-44f0-4045-9132-664c407373a6"))
-(label "GND" (at 50.8 82.55 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e006c892-c776-45f6-8407-229549ff96f2"))
-(symbol (lib_id "yalynka:R") (at 60.96 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f292ce23-782d-4011-aa64-b1b39ff216f4")
-  (property "Reference" "R2" (at 64.77 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "5.1k" (at 64.77 77.47 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "4048646a-0f17-4674-a7a4-005e09720c56")) (pin "2" (uuid "e14aeab4-d34a-49dd-a713-e954367d35f8"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R2") (unit 1)))))
-(wire (pts (xy 60.96 72.39) (xy 60.96 69.85)) (stroke (width 0) (type default)) (uuid "179c3993-e58a-4f99-95af-a4560b047a4c"))
-(label "CC2" (at 60.96 69.85 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "32d6bea5-2202-42c4-96af-0cbf1c1f32cb"))
-(wire (pts (xy 60.96 80.01) (xy 60.96 82.55)) (stroke (width 0) (type default)) (uuid "e158e81a-ac7b-47a2-9287-ff96dc82d580"))
-(label "GND" (at 60.96 82.55 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a11e0823-56dd-4be1-8159-4c4762d649b4"))
-(symbol (lib_id "yalynka:C_Pol") (at 71.12 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f17daa91-5a90-4648-8ae1-1f589a4c8c81")
-  (property "Reference" "C3" (at 74.93 59.69 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "100uF 16V" (at 74.93 62.230000000000004 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm" (at 71.12 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 71.12 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 71.12 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "dede384c-8aac-467f-973e-27c21c86ffc5")) (pin "2" (uuid "48fcb3d1-e55e-48e4-bca7-ed41bce85a36"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "C3") (unit 1)))))
-(wire (pts (xy 71.12 57.15) (xy 71.12 54.61)) (stroke (width 0) (type default)) (uuid "1ef9a16d-3103-46a6-afeb-836a8d5bbdeb"))
-(label "+5V" (at 71.12 54.61 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e3af25ce-5f3f-4317-9192-788de607c38c"))
-(wire (pts (xy 71.12 64.77) (xy 71.12 67.31)) (stroke (width 0) (type default)) (uuid "82390632-cd65-49f0-b814-075d8059937e"))
-(label "GND" (at 71.12 67.31 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a5c6bfe7-0c54-4086-99a7-be0fac78ccdf"))
-(symbol (lib_id "yalynka:R") (at 86.36 45.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fcfeaade-fe94-4797-90dd-a2a915a011bf")
-  (property "Reference" "R11" (at 90.17 44.449999999999996 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "1k" (at 90.17 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 86.36 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "4f9dd765-280c-4b23-9a5b-207886b4a584")) (pin "2" (uuid "5b5ddd7d-980a-459e-a578-3e40776f9abd"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R11") (unit 1)))))
-(wire (pts (xy 86.36 41.91) (xy 86.36 39.37)) (stroke (width 0) (type default)) (uuid "bd220116-71f2-4959-a6ce-6976e065990e"))
-(label "+5V" (at 86.36 39.37 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "62b18ce6-d689-4f01-a2b9-a4f91ba9e308"))
-(wire (pts (xy 86.36 49.53) (xy 86.36 52.07)) (stroke (width 0) (type default)) (uuid "72b273f0-ce46-4345-9cce-a80e646954c7"))
-(label "STAR" (at 86.36 52.07 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a5fef29a-4075-4770-aa9a-a8364a748dcb"))
-(symbol (lib_id "yalynka:LED") (at 86.36 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "aacda571-7eee-410f-9182-ac2ec8a46f86")
-  (property "Reference" "D7" (at 90.17 62.23 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "LED yellow (star)" (at 90.17 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "LED_THT:LED_D5.0mm" (at 86.36 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 86.36 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 86.36 63.5 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "2" (uuid "671f404a-5815-4588-a4ea-9ee3470f99c6")) (pin "1" (uuid "bbac7937-7afd-49d7-83d7-f68756166036"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "D7") (unit 1)))))
-(wire (pts (xy 86.36 59.69) (xy 86.36 57.15)) (stroke (width 0) (type default)) (uuid "5ce97913-b1f1-48d9-a75e-857a008c3f34"))
-(label "STAR" (at 86.36 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f7a27a06-8a45-4a46-bcfe-ae28a4e2cefe"))
-(wire (pts (xy 86.36 67.31) (xy 86.36 69.85)) (stroke (width 0) (type default)) (uuid "ce1f11b6-3c27-41d7-80a1-d3714431887b"))
-(label "GND" (at 86.36 69.85 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "adb327a5-8734-4ff0-903a-9013a9c706f6"))
-(symbol (lib_id "yalynka:R") (at 154.94 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c77678d3-500e-4959-bb6d-8403b3c73712")
-  (property "Reference" "R3" (at 158.75 92.71000000000001 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "22k" (at 158.75 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 154.94 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 154.94 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 154.94 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "be895738-2066-46c1-a994-affccf9f0cea")) (pin "2" (uuid "2d017eba-26d4-42f0-a64e-03af99de5178"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R3") (unit 1)))))
-(wire (pts (xy 154.94 90.17) (xy 154.94 87.63)) (stroke (width 0) (type default)) (uuid "e10d9a4a-0c25-4d73-af2b-b2b4a1c15c85"))
-(label "+5V" (at 154.94 87.63 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3da7aa30-50aa-4330-b75a-156b8c3a4d23"))
-(wire (pts (xy 154.94 97.79) (xy 154.94 100.33)) (stroke (width 0) (type default)) (uuid "e7943aba-628f-421e-b97a-030a590c1b49"))
-(label "B1" (at 154.94 100.33 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4da80fa8-460f-4ac7-bc58-c5e2f036f094"))
-(symbol (lib_id "yalynka:R") (at 175.26 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7398cb8b-d0da-44b1-815d-40458455605a")
-  (property "Reference" "R4" (at 179.07 92.71000000000001 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "22k" (at 179.07 95.25 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 175.26 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 175.26 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 175.26 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "5baa614d-183d-4808-8d86-b647f31887fa")) (pin "2" (uuid "c7ab18e0-5af1-4484-8ec6-e7a66d690968"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R4") (unit 1)))))
-(wire (pts (xy 175.26 90.17) (xy 175.26 87.63)) (stroke (width 0) (type default)) (uuid "99415337-ef21-44ab-8f44-42adbb4e54eb"))
-(label "+5V" (at 175.26 87.63 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b3c1dcb4-7b17-4f19-8c7f-ad7c4fa941bf"))
-(wire (pts (xy 175.26 97.79) (xy 175.26 100.33)) (stroke (width 0) (type default)) (uuid "97fd4ac5-f57b-4d7f-bdce-425ed870ca32"))
-(label "B2" (at 175.26 100.33 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3ce1a3a5-510a-4906-b43e-689ab8930fe0"))
-(symbol (lib_id "yalynka:C_Pol") (at 154.94 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fb0e67d4-a6f2-4f17-baae-d240a8c30901")
-  (property "Reference" "C1" (at 158.75 118.11 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "47uF 16V" (at 158.75 120.64999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm" (at 154.94 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 154.94 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 154.94 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "6b2f5646-f7a0-41bf-8424-ad6de7083ad8")) (pin "2" (uuid "372077a1-1325-4faf-a4c4-95a136a012c2"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "C1") (unit 1)))))
-(wire (pts (xy 154.94 115.57) (xy 154.94 113.03)) (stroke (width 0) (type default)) (uuid "dbd67cb3-9cd7-462b-927b-950a27d8fc8f"))
-(label "COL1" (at 154.94 113.03 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "46e850fc-5122-4d4b-8e61-7d62221b1f60"))
-(wire (pts (xy 154.94 123.19) (xy 154.94 125.73)) (stroke (width 0) (type default)) (uuid "eb669022-7cd5-4222-9c42-43960aacc0bd"))
-(label "B2" (at 154.94 125.73 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "25beb015-f03a-429b-a085-e53eaee00fc5"))
-(symbol (lib_id "yalynka:C_Pol") (at 175.26 119.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "97990932-e788-48c8-8faf-135c442e3da4")
-  (property "Reference" "C2" (at 179.07 118.11 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "47uF 16V" (at 179.07 120.64999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm" (at 175.26 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 175.26 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 175.26 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "a9111534-f122-4fd7-b649-ade5fac16f2e")) (pin "2" (uuid "d67d173f-3a88-4111-a0d1-37f7eb9f8d77"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "C2") (unit 1)))))
-(wire (pts (xy 175.26 115.57) (xy 175.26 113.03)) (stroke (width 0) (type default)) (uuid "a4be8b7d-e433-4aeb-baac-12a61e843aab"))
-(label "COL2" (at 175.26 113.03 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f94141b4-2df5-4a59-b9d8-e4f576a7f57f"))
-(wire (pts (xy 175.26 123.19) (xy 175.26 125.73)) (stroke (width 0) (type default)) (uuid "80d0c625-0ccb-4a63-bc21-af96c0d6070b"))
-(label "B1" (at 175.26 125.73 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fb1c3e14-733d-4f52-8bc3-95522e1366ea"))
-(symbol (lib_id "yalynka:Q_NPN_CBE") (at 137.16 142.24 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "85ed39bc-1245-4f6e-8a95-96eb477413a2")
-  (property "Reference" "Q1" (at 140.97 140.97 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "BC547B" (at 140.97 143.51000000000002 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 137.16 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 137.16 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 137.16 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "575e8623-6407-4a5c-bd44-86553dc69d52")) (pin "2" (uuid "8ec89744-92d9-4ee0-8f95-51bc12269320")) (pin "3" (uuid "b59052b3-79dd-48a7-8745-367d03984f69"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "Q1") (unit 1)))))
-(wire (pts (xy 139.7 137.16) (xy 139.7 134.62)) (stroke (width 0) (type default)) (uuid "8d4dc861-6bdb-49d0-8612-281ab20dbfb9"))
-(label "COL1" (at 139.7 134.62 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9b734e55-c303-493e-8273-0b282980f77f"))
-(wire (pts (xy 132.08 142.24) (xy 129.54 142.24)) (stroke (width 0) (type default)) (uuid "b2f04cfe-728b-4c6a-9de0-a4e0427f8c92"))
-(label "B1" (at 129.54 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6630189f-6b7b-4d67-9989-dd36e7326864"))
-(wire (pts (xy 139.7 147.32) (xy 139.7 149.86)) (stroke (width 0) (type default)) (uuid "bf2db4f2-1416-435a-8795-607c9c10986d"))
-(label "GND" (at 139.7 149.86 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9ead49fe-49ee-4c6e-85cf-949a3c557883"))
-(symbol (lib_id "yalynka:Q_NPN_CBE") (at 200.66 142.24 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4f5709a0-8c6c-4e0e-a0a1-b26ef593ec8a")
-  (property "Reference" "Q2" (at 204.47 140.97 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "BC547B" (at 204.47 143.51000000000002 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 200.66 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 200.66 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 200.66 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "459de6b6-311b-429f-8779-a5a948d89a56")) (pin "2" (uuid "c08c1a32-fc8d-45bc-8a1e-4425a7cd3e1f")) (pin "3" (uuid "e3b8f870-c9a4-483d-bc8e-b8d5f130965c"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "Q2") (unit 1)))))
-(wire (pts (xy 203.2 137.16) (xy 203.2 134.62)) (stroke (width 0) (type default)) (uuid "f66c2eb8-4ca5-4806-b228-a857340f97ca"))
-(label "COL2" (at 203.2 134.62 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ab06ebe6-3aa2-46c5-9354-d1963ebe63e6"))
-(wire (pts (xy 195.58 142.24) (xy 193.04 142.24)) (stroke (width 0) (type default)) (uuid "e698e1a9-f267-4a6f-9dfb-fb4e4fc09cd8"))
-(label "B2" (at 193.04 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "7183da36-80e8-4469-bc2a-98339c537261"))
-(wire (pts (xy 203.2 147.32) (xy 203.2 149.86)) (stroke (width 0) (type default)) (uuid "4fce6748-dbbf-4c7d-91cf-6649c31cf4cd"))
-(label "GND" (at 203.2 149.86 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "da0cccb0-dec0-44f0-b545-34d1247e6f04"))
-(symbol (lib_id "yalynka:R") (at 114.3 55.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8d605dd9-3b5e-45f4-a4f5-fb2d8f803a22")
-  (property "Reference" "R5" (at 118.11 54.61 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "330" (at 118.11 57.150000000000006 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 114.3 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 114.3 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 114.3 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "c08fb011-8390-4642-bbb2-94b88204b5a3")) (pin "2" (uuid "1746e2fb-d58b-4108-8388-998a814bf372"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R5") (unit 1)))))
-(wire (pts (xy 114.3 52.07) (xy 114.3 49.53)) (stroke (width 0) (type default)) (uuid "47ab48fa-bcc7-4afa-98a4-388a703c149f"))
-(label "+5V" (at 114.3 49.53 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1cd27601-af4f-4d2c-92f5-c6a6ef88ed49"))
-(wire (pts (xy 114.3 59.69) (xy 114.3 62.23)) (stroke (width 0) (type default)) (uuid "4506f32f-ce66-46fb-a76c-c0a700e3ac89"))
-(label "LEDA1" (at 114.3 62.23 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "87097b67-2ebf-4bb3-bb80-55d7baa88ed9"))
-(symbol (lib_id "yalynka:LED") (at 114.3 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "72edd675-065d-4839-aa62-193c3bcb4721")
-  (property "Reference" "D1" (at 118.11 72.39 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "LED red 5mm" (at 118.11 74.92999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "LED_THT:LED_D5.0mm" (at 114.3 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 114.3 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 114.3 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "2" (uuid "1e7e89bd-f6b3-4142-b2a3-46792f162c57")) (pin "1" (uuid "a8803743-9a21-4f3f-aa95-f84b46593312"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "D1") (unit 1)))))
-(wire (pts (xy 114.3 69.85) (xy 114.3 67.31)) (stroke (width 0) (type default)) (uuid "e91a6e19-0f6f-4389-b26e-7774e6984e45"))
-(label "LEDA1" (at 114.3 67.31 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fe866022-a668-47e4-952e-7fc7e35c6279"))
-(wire (pts (xy 114.3 77.47) (xy 114.3 80.01)) (stroke (width 0) (type default)) (uuid "ab69c795-eacd-4647-85ce-5b2de797e2f9"))
-(label "COL1" (at 114.3 80.01 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c60b3461-1b51-497a-9a4e-d4d48063edba"))
-(symbol (lib_id "yalynka:R") (at 127.0 55.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2bf43f26-867a-49c3-800e-5b82e2b7560b")
-  (property "Reference" "R6" (at 130.81 54.61 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "330" (at 130.81 57.150000000000006 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 127.0 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 127.0 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 127.0 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "66489214-60ab-4dec-9363-027d8f52e250")) (pin "2" (uuid "c448faef-542e-42d0-b4eb-7f2e9e809da9"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R6") (unit 1)))))
-(wire (pts (xy 127.0 52.07) (xy 127.0 49.53)) (stroke (width 0) (type default)) (uuid "60a93336-45df-4488-ad27-1975bfb65d18"))
-(label "+5V" (at 127.0 49.53 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "68abae00-12a4-4d0f-8b10-1fc7f73c3ce9"))
-(wire (pts (xy 127.0 59.69) (xy 127.0 62.23)) (stroke (width 0) (type default)) (uuid "40c10d0d-8cf1-4817-887a-8f11a017f70c"))
-(label "LEDA2" (at 127.0 62.23 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2e21e552-db49-4f7c-9cb7-5165568ebeb3"))
-(symbol (lib_id "yalynka:LED") (at 127.0 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "68968778-0290-43a5-93c3-e837261cd6f3")
-  (property "Reference" "D2" (at 130.81 72.39 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "LED green 5mm" (at 130.81 74.92999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "LED_THT:LED_D5.0mm" (at 127.0 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 127.0 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 127.0 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "2" (uuid "8b0fe216-471b-4564-a8d8-281d11809784")) (pin "1" (uuid "e160632b-925d-457e-9aa1-c73ea0f402b8"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "D2") (unit 1)))))
-(wire (pts (xy 127.0 69.85) (xy 127.0 67.31)) (stroke (width 0) (type default)) (uuid "6472f908-5d18-4d9b-a198-afda18a56823"))
-(label "LEDA2" (at 127.0 67.31 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "10c32cfd-8645-4515-98df-a59ebb51cb7d"))
-(wire (pts (xy 127.0 77.47) (xy 127.0 80.01)) (stroke (width 0) (type default)) (uuid "e2286d6d-f5be-44a0-ba34-c99e23831a18"))
-(label "COL1" (at 127.0 80.01 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8a9294f5-5b67-4a33-a100-bdd9a8a6a99a"))
-(symbol (lib_id "yalynka:R") (at 139.7 55.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5c79d2bf-1886-4d7b-8782-4bdf302e159d")
-  (property "Reference" "R7" (at 143.51 54.61 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "330" (at 143.51 57.150000000000006 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 139.7 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 139.7 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 139.7 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "83546f6f-89f2-4634-ad3d-5be96f828477")) (pin "2" (uuid "0f354f54-eb9e-4637-afdc-fe632e168c52"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R7") (unit 1)))))
-(wire (pts (xy 139.7 52.07) (xy 139.7 49.53)) (stroke (width 0) (type default)) (uuid "da51387d-53d7-449d-9d78-5684935f824b"))
-(label "+5V" (at 139.7 49.53 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f8a22113-7bc2-4811-98c8-89b2213eb4eb"))
-(wire (pts (xy 139.7 59.69) (xy 139.7 62.23)) (stroke (width 0) (type default)) (uuid "3da231ed-b801-442a-9f00-9579c8633559"))
-(label "LEDA3" (at 139.7 62.23 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3c462707-1675-41d9-b87e-4a35f1a63ef6"))
-(symbol (lib_id "yalynka:LED") (at 139.7 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6bc81f15-ce18-4015-9b70-ea0068a0fa6e")
-  (property "Reference" "D3" (at 143.51 72.39 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "LED blue 5mm" (at 143.51 74.92999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "LED_THT:LED_D5.0mm" (at 139.7 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 139.7 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 139.7 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "2" (uuid "61d6ca1f-4432-4e36-b459-52e0df0dfdfc")) (pin "1" (uuid "9c982e55-38e9-4b0d-8f05-26f88e571e92"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "D3") (unit 1)))))
-(wire (pts (xy 139.7 69.85) (xy 139.7 67.31)) (stroke (width 0) (type default)) (uuid "a416b5b3-1acd-4c2e-9fa9-af2fed3f5c66"))
-(label "LEDA3" (at 139.7 67.31 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "553c9b04-539f-4f6f-b72d-7b8f91a0707f"))
-(wire (pts (xy 139.7 77.47) (xy 139.7 80.01)) (stroke (width 0) (type default)) (uuid "c9220af6-523e-4d27-b5f8-248dc0351899"))
-(label "COL1" (at 139.7 80.01 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a2e3c617-320b-4503-b768-3c555b95c69b"))
-(symbol (lib_id "yalynka:R") (at 190.5 55.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "541908ea-ab3a-4025-8a62-5a3010f36eb0")
-  (property "Reference" "R8" (at 194.31 54.61 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "330" (at 194.31 57.150000000000006 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 190.5 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 190.5 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 190.5 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "06b3266a-8c07-4723-a80d-c102600591c3")) (pin "2" (uuid "6fb0cb3f-a788-4f8b-94e4-b5318924f64c"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R8") (unit 1)))))
-(wire (pts (xy 190.5 52.07) (xy 190.5 49.53)) (stroke (width 0) (type default)) (uuid "8543127c-951f-4a92-ab16-4a6d1fb561f7"))
-(label "+5V" (at 190.5 49.53 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2424fbc3-d137-485b-a6f4-5d37eca1e3a9"))
-(wire (pts (xy 190.5 59.69) (xy 190.5 62.23)) (stroke (width 0) (type default)) (uuid "79af8ccc-bbee-400c-9505-30f42ba86516"))
-(label "LEDB1" (at 190.5 62.23 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "86abe157-0d90-4cc3-b154-d5516f204ce2"))
-(symbol (lib_id "yalynka:LED") (at 190.5 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "72a78597-5143-4e10-8f7e-813d202882d3")
-  (property "Reference" "D4" (at 194.31 72.39 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "LED yellow 5mm" (at 194.31 74.92999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "LED_THT:LED_D5.0mm" (at 190.5 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 190.5 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 190.5 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "2" (uuid "f09be6e6-4564-41e9-a943-b798d937c782")) (pin "1" (uuid "f48e418a-dd99-4da3-be69-911e533f9cbe"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "D4") (unit 1)))))
-(wire (pts (xy 190.5 69.85) (xy 190.5 67.31)) (stroke (width 0) (type default)) (uuid "e26e4183-e8fe-4e48-a844-a5cc86c73b50"))
-(label "LEDB1" (at 190.5 67.31 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9650b02b-2ba2-4dcb-89d9-99b5d07c1314"))
-(wire (pts (xy 190.5 77.47) (xy 190.5 80.01)) (stroke (width 0) (type default)) (uuid "dfe8016f-cbf3-4957-8a79-5c1bd9ca8201"))
-(label "COL2" (at 190.5 80.01 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0689f444-a9bd-400f-aa5c-fe995d9b3a5d"))
-(symbol (lib_id "yalynka:R") (at 203.2 55.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "25d502af-1a4d-4ad5-8b21-dc02f2ebc2d8")
-  (property "Reference" "R9" (at 207.01 54.61 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "330" (at 207.01 57.150000000000006 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 203.2 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 203.2 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 203.2 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "38e60bd1-3656-4c4d-b2c5-2181c67651c6")) (pin "2" (uuid "ddd47631-8215-4b06-87b4-32edb28a0b20"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R9") (unit 1)))))
-(wire (pts (xy 203.2 52.07) (xy 203.2 49.53)) (stroke (width 0) (type default)) (uuid "67dd76d0-9ec6-423a-846c-0f3a2f896447"))
-(label "+5V" (at 203.2 49.53 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9c53421c-3a99-4fca-9dac-03c4fad0ae6f"))
-(wire (pts (xy 203.2 59.69) (xy 203.2 62.23)) (stroke (width 0) (type default)) (uuid "1fc5f59d-7cd5-46be-9abd-b5f0ea43c88e"))
-(label "LEDB2" (at 203.2 62.23 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b6a07137-d6a6-4ff8-89a9-abcc7c0de39c"))
-(symbol (lib_id "yalynka:LED") (at 203.2 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "112da42f-72be-4c07-a21f-6dc2d4024bd0")
-  (property "Reference" "D5" (at 207.01 72.39 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "LED red 5mm" (at 207.01 74.92999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "LED_THT:LED_D5.0mm" (at 203.2 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 203.2 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 203.2 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "2" (uuid "1b4c3c72-34e4-401d-8126-1fa41fef0e5e")) (pin "1" (uuid "b6c76845-952c-422d-bb34-1153653322a7"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "D5") (unit 1)))))
-(wire (pts (xy 203.2 69.85) (xy 203.2 67.31)) (stroke (width 0) (type default)) (uuid "64992e7f-24bf-4ee3-b296-a3692cced45a"))
-(label "LEDB2" (at 203.2 67.31 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0bf94c2e-5000-470a-bef3-0e10ae7533e7"))
-(wire (pts (xy 203.2 77.47) (xy 203.2 80.01)) (stroke (width 0) (type default)) (uuid "8bbc943f-9477-4d63-a44b-18fc0bca931a"))
-(label "COL2" (at 203.2 80.01 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "02860763-7376-44b0-8993-e72070c8dd96"))
-(symbol (lib_id "yalynka:R") (at 215.9 55.88 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b677ecb5-4421-46d4-8dfe-b66d6ed377ad")
-  (property "Reference" "R10" (at 219.71 54.61 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "330" (at 219.71 57.150000000000006 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 215.9 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 215.9 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 215.9 55.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "1" (uuid "fed3d024-e79c-4642-8e08-b12849d74470")) (pin "2" (uuid "b29a1c16-9e62-4284-b16c-d57ef01f8c94"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "R10") (unit 1)))))
-(wire (pts (xy 215.9 52.07) (xy 215.9 49.53)) (stroke (width 0) (type default)) (uuid "dc7c5c93-9caf-4855-96cc-3d7096e7d879"))
-(label "+5V" (at 215.9 49.53 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7f4f418a-6efa-4eab-9252-2f611a0227c8"))
-(wire (pts (xy 215.9 59.69) (xy 215.9 62.23)) (stroke (width 0) (type default)) (uuid "1b735684-64ed-45da-a9ec-5e8dfd6f6385"))
-(label "LEDB3" (at 215.9 62.23 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f33e6115-1e83-4887-a808-530c0ae934b9"))
-(symbol (lib_id "yalynka:LED") (at 215.9 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c5d5ee3b-0690-4144-9dda-b97aac3dd406")
-  (property "Reference" "D6" (at 219.71 72.39 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "LED green 5mm" (at 219.71 74.92999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "LED_THT:LED_D5.0mm" (at 215.9 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "~" (at 215.9 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "" (at 215.9 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (pin "2" (uuid "99a67c06-82d6-4dac-ad68-92885bca7c11")) (pin "1" (uuid "033699ca-a626-45e2-a61c-db5ccdca86ad"))
-  (instances (project "yalynka" (path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0" (reference "D6") (unit 1)))))
-(wire (pts (xy 215.9 69.85) (xy 215.9 67.31)) (stroke (width 0) (type default)) (uuid "f4315338-86ae-4a17-9d7a-14ad8f7b09b8"))
-(label "LEDB3" (at 215.9 67.31 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "42178195-a4de-4558-b0f5-841f7afd56df"))
-(wire (pts (xy 215.9 77.47) (xy 215.9 80.01)) (stroke (width 0) (type default)) (uuid "f838a952-8a08-4eef-89a5-62395cb3f9d8"))
-(label "COL2" (at 215.9 80.01 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2c35a996-ba4f-4dd0-873b-23868fbb3638"))
-(text "Ялинка на мультивібраторі: f ≈ 1/(1.38·R3·C1) ≈ 0.7 Гц. D1–D3 та D4–D6 блимають по черзі, D7 (зірка) світить постійно." (exclude_from_sim no) (at 25.4 185.42 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "ff8cf116-f04e-44ea-8354-393aa9699aee"))
- (sheet_instances (path "/" (page "1")))
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "302c0d11-bfe5-49d1-9e3e-c7063e03eef0")
+	(paper "A4")
+	(title_block
+		(title "Ялинка на мультивібраторі")
+		(date "2026-11-18")
+		(rev "1.0")
+		(company "Курс: створення власного пристрою")
+		(comment 1 "Розробила: Гладишкевич Олександра")
+		(comment 2 "Група: Б-174-23-1-СУ")
+	)
+	(lib_symbols
+		(symbol "yalynka:C_Pol"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C_Pol"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Pol_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.032 -0.254)
+					(end 2.032 -0.762)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 2.286) (xy -0.508 2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 2.794) (xy -1.016 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Pol_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "yalynka:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy 1.27 1.27) (xy 0 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 0) (xy 3.048 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 -1.016) (xy 3.048 0.254)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "yalynka:Q_NPN_CBE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Q_NPN_CBE"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_NPN_CBE_0_1"
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -1.778) (xy 2.032 -2.286) (xy 1.27 -2.286) (xy 1.524 -1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "Q_NPN_CBE_1_1"
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 5.715)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "yalynka:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "yalynka:SW_SPST"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPST"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPST_0_1"
+				(circle
+					(center 0 2.032)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.032)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.381 -1.651) (xy 1.778 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPST_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "yalynka:USB_C_Power"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "USB_C_Power"
+				(at -5.08 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_C_Power_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "USB_C_Power_1_1"
+				(pin power_out line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Ялинка на мультивібраторі: f ≈ 1/(1.38·R3·C1) ≈ 0.7 Гц. D1–D3 та D4–D6 блимають по черзі, D7 (зірка) світить постійно."
+		(exclude_from_sim no)
+		(at 25.4 185.42 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff8cf116-f04e-44ea-8354-393aa9699aee")
+	)
+	(wire
+		(pts
+			(xy 38.1 60.96) (xy 40.64 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a899ebf-9227-44f3-a079-dd5a8b803b2a")
+	)
+	(wire
+		(pts
+			(xy 60.96 72.39) (xy 60.96 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "179c3993-e58a-4f99-95af-a4560b047a4c")
+	)
+	(wire
+		(pts
+			(xy 215.9 59.69) (xy 215.9 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b735684-64ed-45da-a9ec-5e8dfd6f6385")
+	)
+	(wire
+		(pts
+			(xy 71.12 57.15) (xy 71.12 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ef9a16d-3103-46a6-afeb-836a8d5bbdeb")
+	)
+	(wire
+		(pts
+			(xy 203.2 59.69) (xy 203.2 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fc5f59d-7cd5-46be-9abd-b5f0ea43c88e")
+	)
+	(wire
+		(pts
+			(xy 50.8 35.56) (xy 50.8 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e2a7579-422c-4098-a421-a7793288dc7d")
+	)
+	(wire
+		(pts
+			(xy 139.7 59.69) (xy 139.7 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3da231ed-b801-442a-9f00-9579c8633559")
+	)
+	(wire
+		(pts
+			(xy 127 59.69) (xy 127 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40c10d0d-8cf1-4817-887a-8f11a017f70c")
+	)
+	(wire
+		(pts
+			(xy 114.3 59.69) (xy 114.3 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4506f32f-ce66-46fb-a76c-c0a700e3ac89")
+	)
+	(wire
+		(pts
+			(xy 114.3 52.07) (xy 114.3 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47ab48fa-bcc7-4afa-98a4-388a703c149f")
+	)
+	(wire
+		(pts
+			(xy 203.2 147.32) (xy 203.2 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fce6748-dbbf-4c7d-91cf-6649c31cf4cd")
+	)
+	(wire
+		(pts
+			(xy 86.36 59.69) (xy 86.36 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ce97913-b1f1-48d9-a75e-857a008c3f34")
+	)
+	(wire
+		(pts
+			(xy 127 52.07) (xy 127 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60a93336-45df-4488-ad27-1975bfb65d18")
+	)
+	(wire
+		(pts
+			(xy 127 69.85) (xy 127 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6472f908-5d18-4d9b-a198-afda18a56823")
+	)
+	(wire
+		(pts
+			(xy 203.2 69.85) (xy 203.2 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64992e7f-24bf-4ee3-b296-a3692cced45a")
+	)
+	(wire
+		(pts
+			(xy 203.2 52.07) (xy 203.2 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67dd76d0-9ec6-423a-846c-0f3a2f896447")
+	)
+	(wire
+		(pts
+			(xy 86.36 49.53) (xy 86.36 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72b273f0-ce46-4345-9cce-a80e646954c7")
+	)
+	(wire
+		(pts
+			(xy 190.5 59.69) (xy 190.5 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79af8ccc-bbee-400c-9505-30f42ba86516")
+	)
+	(wire
+		(pts
+			(xy 175.26 123.19) (xy 175.26 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d0c625-0ccb-4a63-bc21-af96c0d6070b")
+	)
+	(wire
+		(pts
+			(xy 71.12 64.77) (xy 71.12 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82390632-cd65-49f0-b814-075d8059937e")
+	)
+	(wire
+		(pts
+			(xy 190.5 52.07) (xy 190.5 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8543127c-951f-4a92-ab16-4a6d1fb561f7")
+	)
+	(wire
+		(pts
+			(xy 203.2 77.47) (xy 203.2 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bbc943f-9477-4d63-a44b-18fc0bca931a")
+	)
+	(wire
+		(pts
+			(xy 139.7 137.16) (xy 139.7 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d4dc861-6bdb-49d0-8612-281ab20dbfb9")
+	)
+	(wire
+		(pts
+			(xy 175.26 97.79) (xy 175.26 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97fd4ac5-f57b-4d7f-bdce-425ed870ca32")
+	)
+	(wire
+		(pts
+			(xy 175.26 90.17) (xy 175.26 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99415337-ef21-44ab-8f44-42adbb4e54eb")
+	)
+	(wire
+		(pts
+			(xy 50.8 45.72) (xy 50.8 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1780558-7c5e-4694-ba34-85b9d3837e1a")
+	)
+	(wire
+		(pts
+			(xy 139.7 69.85) (xy 139.7 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a416b5b3-1acd-4c2e-9fa9-af2fed3f5c66")
+	)
+	(wire
+		(pts
+			(xy 175.26 115.57) (xy 175.26 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4be8b7d-e433-4aeb-baac-12a61e843aab")
+	)
+	(wire
+		(pts
+			(xy 114.3 77.47) (xy 114.3 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab69c795-eacd-4647-85ce-5b2de797e2f9")
+	)
+	(wire
+		(pts
+			(xy 132.08 142.24) (xy 129.54 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2f04cfe-728b-4c6a-9de0-a4e0427f8c92")
+	)
+	(wire
+		(pts
+			(xy 50.8 72.39) (xy 50.8 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcb98625-00ba-4e2c-b677-d5c46d69b108")
+	)
+	(wire
+		(pts
+			(xy 86.36 41.91) (xy 86.36 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd220116-71f2-4959-a6ce-6976e065990e")
+	)
+	(wire
+		(pts
+			(xy 139.7 147.32) (xy 139.7 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf2db4f2-1416-435a-8795-607c9c10986d")
+	)
+	(wire
+		(pts
+			(xy 38.1 63.5) (xy 40.64 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4b5609b-fde4-49a6-ba5a-720280c6c0f6")
+	)
+	(wire
+		(pts
+			(xy 139.7 77.47) (xy 139.7 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9220af6-523e-4d27-b5f8-248dc0351899")
+	)
+	(wire
+		(pts
+			(xy 86.36 67.31) (xy 86.36 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce1f11b6-3c27-41d7-80a1-d3714431887b")
+	)
+	(wire
+		(pts
+			(xy 50.8 80.01) (xy 50.8 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d47b4968-44f0-4045-9132-664c407373a6")
+	)
+	(wire
+		(pts
+			(xy 139.7 52.07) (xy 139.7 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da51387d-53d7-449d-9d78-5684935f824b")
+	)
+	(wire
+		(pts
+			(xy 154.94 115.57) (xy 154.94 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbd67cb3-9cd7-462b-927b-950a27d8fc8f")
+	)
+	(wire
+		(pts
+			(xy 215.9 52.07) (xy 215.9 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc7c5c93-9caf-4855-96cc-3d7096e7d879")
+	)
+	(wire
+		(pts
+			(xy 190.5 77.47) (xy 190.5 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe8016f-cbf3-4957-8a79-5c1bd9ca8201")
+	)
+	(wire
+		(pts
+			(xy 154.94 90.17) (xy 154.94 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e10d9a4a-0c25-4d73-af2b-b2b4a1c15c85")
+	)
+	(wire
+		(pts
+			(xy 60.96 80.01) (xy 60.96 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e158e81a-ac7b-47a2-9287-ff96dc82d580")
+	)
+	(wire
+		(pts
+			(xy 127 77.47) (xy 127 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2286d6d-f5be-44a0-ba34-c99e23831a18")
+	)
+	(wire
+		(pts
+			(xy 190.5 69.85) (xy 190.5 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e26e4183-e8fe-4e48-a844-a5cc86c73b50")
+	)
+	(wire
+		(pts
+			(xy 195.58 142.24) (xy 193.04 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e698e1a9-f267-4a6f-9dfb-fb4e4fc09cd8")
+	)
+	(wire
+		(pts
+			(xy 154.94 97.79) (xy 154.94 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7943aba-628f-421e-b97a-030a590c1b49")
+	)
+	(wire
+		(pts
+			(xy 38.1 58.42) (xy 40.64 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8cd1bda-ded0-4941-a028-aa0eb8c2c69b")
+	)
+	(wire
+		(pts
+			(xy 114.3 69.85) (xy 114.3 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e91a6e19-0f6f-4389-b26e-7774e6984e45")
+	)
+	(wire
+		(pts
+			(xy 154.94 123.19) (xy 154.94 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb669022-7cd5-4222-9c42-43960aacc0bd")
+	)
+	(wire
+		(pts
+			(xy 215.9 69.85) (xy 215.9 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4315338-86ae-4a17-9d7a-14ad8f7b09b8")
+	)
+	(wire
+		(pts
+			(xy 203.2 137.16) (xy 203.2 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f66c2eb8-4ca5-4806-b228-a857340f97ca")
+	)
+	(wire
+		(pts
+			(xy 215.9 77.47) (xy 215.9 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f838a952-8a08-4eef-89a5-62395cb3f9d8")
+	)
+	(wire
+		(pts
+			(xy 30.48 71.12) (xy 30.48 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff6d1b2e-f6f8-44c2-8793-17c4a3ff093a")
+	)
+	(label "COL2"
+		(at 203.2 80.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02860763-7376-44b0-8993-e72070c8dd96")
+	)
+	(label "COL2"
+		(at 190.5 80.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0689f444-a9bd-400f-aa5c-fe995d9b3a5d")
+	)
+	(label "LEDB2"
+		(at 203.2 67.31 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0bf94c2e-5000-470a-bef3-0e10ae7533e7")
+	)
+	(label "VBUS"
+		(at 50.8 33.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0de85366-d7bb-4585-b945-a7452cefb544")
+	)
+	(label "LEDA2"
+		(at 127 67.31 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "10c32cfd-8645-4515-98df-a59ebb51cb7d")
+	)
+	(label "+5V"
+		(at 50.8 48.26 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "180ec999-93ae-4ce1-94fb-79c8b75300a2")
+	)
+	(label "+5V"
+		(at 114.3 49.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1cd27601-af4f-4d2c-92f5-c6a6ef88ed49")
+	)
+	(label "+5V"
+		(at 190.5 49.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2424fbc3-d137-485b-a6f4-5d37eca1e3a9")
+	)
+	(label "B2"
+		(at 154.94 125.73 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25beb015-f03a-429b-a085-e53eaee00fc5")
+	)
+	(label "COL2"
+		(at 215.9 80.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2c35a996-ba4f-4dd0-873b-23868fbb3638")
+	)
+	(label "LEDA2"
+		(at 127 62.23 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2e21e552-db49-4f7c-9cb7-5165568ebeb3")
+	)
+	(label "CC2"
+		(at 60.96 69.85 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32d6bea5-2202-42c4-96af-0cbf1c1f32cb")
+	)
+	(label "LEDA3"
+		(at 139.7 62.23 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c462707-1675-41d9-b87e-4a35f1a63ef6")
+	)
+	(label "B2"
+		(at 175.26 100.33 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ce1a3a5-510a-4906-b43e-689ab8930fe0")
+	)
+	(label "+5V"
+		(at 154.94 87.63 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3da7aa30-50aa-4330-b75a-156b8c3a4d23")
+	)
+	(label "LEDB3"
+		(at 215.9 67.31 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "42178195-a4de-4558-b0f5-841f7afd56df")
+	)
+	(label "COL1"
+		(at 154.94 113.03 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46e850fc-5122-4d4b-8e61-7d62221b1f60")
+	)
+	(label "CC1"
+		(at 40.64 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4bf51d22-7f36-467d-b9cf-4e39d6e49b4b")
+	)
+	(label "B1"
+		(at 154.94 100.33 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4da80fa8-460f-4ac7-bc58-c5e2f036f094")
+	)
+	(label "LEDA3"
+		(at 139.7 67.31 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "553c9b04-539f-4f6f-b72d-7b8f91a0707f")
+	)
+	(label "+5V"
+		(at 86.36 39.37 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62b18ce6-d689-4f01-a2b9-a4f91ba9e308")
+	)
+	(label "B1"
+		(at 129.54 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6630189f-6b7b-4d67-9989-dd36e7326864")
+	)
+	(label "+5V"
+		(at 127 49.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "68abae00-12a4-4d0f-8b10-1fc7f73c3ce9")
+	)
+	(label "B2"
+		(at 193.04 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7183da36-80e8-4469-bc2a-98339c537261")
+	)
+	(label "+5V"
+		(at 215.9 49.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f4f418a-6efa-4eab-9252-2f611a0227c8")
+	)
+	(label "GND"
+		(at 30.48 73.66 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8165d72c-53ba-40a2-b9cc-724177661b34")
+	)
+	(label "LEDB1"
+		(at 190.5 62.23 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "86abe157-0d90-4cc3-b154-d5516f204ce2")
+	)
+	(label "LEDA1"
+		(at 114.3 62.23 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "87097b67-2ebf-4bb3-bb80-55d7baa88ed9")
+	)
+	(label "COL1"
+		(at 127 80.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8a9294f5-5b67-4a33-a100-bdd9a8a6a99a")
+	)
+	(label "LEDB1"
+		(at 190.5 67.31 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9650b02b-2ba2-4dcb-89d9-99b5d07c1314")
+	)
+	(label "COL1"
+		(at 139.7 134.62 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b734e55-c303-493e-8273-0b282980f77f")
+	)
+	(label "+5V"
+		(at 203.2 49.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c53421c-3a99-4fca-9dac-03c4fad0ae6f")
+	)
+	(label "GND"
+		(at 139.7 149.86 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9ead49fe-49ee-4c6e-85cf-949a3c557883")
+	)
+	(label "CC1"
+		(at 50.8 69.85 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fbf3bcf-7562-4445-939a-8fc48b5e78f0")
+	)
+	(label "GND"
+		(at 60.96 82.55 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a11e0823-56dd-4be1-8159-4c4762d649b4")
+	)
+	(label "COL1"
+		(at 139.7 80.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a2e3c617-320b-4503-b768-3c555b95c69b")
+	)
+	(label "GND"
+		(at 71.12 67.31 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a5c6bfe7-0c54-4086-99a7-be0fac78ccdf")
+	)
+	(label "STAR"
+		(at 86.36 52.07 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a5fef29a-4075-4770-aa9a-a8364a748dcb")
+	)
+	(label "CC2"
+		(at 40.64 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a677244d-6f89-4084-a9e7-3b9d32e7307e")
+	)
+	(label "COL2"
+		(at 203.2 134.62 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab06ebe6-3aa2-46c5-9354-d1963ebe63e6")
+	)
+	(label "GND"
+		(at 86.36 69.85 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "adb327a5-8734-4ff0-903a-9013a9c706f6")
+	)
+	(label "+5V"
+		(at 175.26 87.63 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3c1dcb4-7b17-4f19-8c7f-ad7c4fa941bf")
+	)
+	(label "LEDB2"
+		(at 203.2 62.23 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b6a07137-d6a6-4ff8-89a9-abcc7c0de39c")
+	)
+	(label "COL1"
+		(at 114.3 80.01 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c60b3461-1b51-497a-9a4e-d4d48063edba")
+	)
+	(label "GND"
+		(at 203.2 149.86 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "da0cccb0-dec0-44f0-b545-34d1247e6f04")
+	)
+	(label "GND"
+		(at 50.8 82.55 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e006c892-c776-45f6-8407-229549ff96f2")
+	)
+	(label "+5V"
+		(at 71.12 54.61 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3af25ce-5f3f-4317-9192-788de607c38c")
+	)
+	(label "LEDB3"
+		(at 215.9 62.23 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f33e6115-1e83-4887-a808-530c0ae934b9")
+	)
+	(label "VBUS"
+		(at 40.64 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f391865a-dd0c-4b6a-a213-90ed18d27dd5")
+	)
+	(label "STAR"
+		(at 86.36 57.15 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7a27a06-8a45-4a46-bcfe-ae28a4e2cefe")
+	)
+	(label "+5V"
+		(at 139.7 49.53 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8a22113-7bc2-4811-98c8-89b2213eb4eb")
+	)
+	(label "COL2"
+		(at 175.26 113.03 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f94141b4-2df5-4a59-b9d8-e4f576a7f57f")
+	)
+	(label "B1"
+		(at 175.26 125.73 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fb1c3e14-733d-4f52-8bc3-95522e1366ea")
+	)
+	(label "LEDA1"
+		(at 114.3 67.31 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe866022-a668-47e4-952e-7fc7e35c6279")
+	)
+	(symbol
+		(lib_id "yalynka:LED")
+		(at 203.2 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "112da42f-72be-4c07-a21f-6dc2d4024bd0")
+		(property "Reference" "D5"
+			(at 207.01 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED red 5mm"
+			(at 207.01 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 203.2 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1b4c3c72-34e4-401d-8126-1fa41fef0e5e")
+		)
+		(pin "1"
+			(uuid "b6c76845-952c-422d-bb34-1153653322a7")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 203.2 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25d502af-1a4d-4ad5-8b21-dc02f2ebc2d8")
+		(property "Reference" "R9"
+			(at 207.01 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 207.01 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38e60bd1-3656-4c4d-b2c5-2181c67651c6")
+		)
+		(pin "2"
+			(uuid "ddd47631-8215-4b06-87b4-32edb28a0b20")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:SW_SPST")
+		(at 50.8 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a523f40-5cd0-4fb7-814f-506cb9325cc1")
+		(property "Reference" "SW1"
+			(at 54.61 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ON/OFF"
+			(at 54.61 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
+			(at 50.8 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e98f26af-f1fe-485c-84ef-9a6cee8bc654")
+		)
+		(pin "2"
+			(uuid "149aa7e0-0dd9-4fff-a3aa-a442f9d21dd9")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 127 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2bf43f26-867a-49c3-800e-5b82e2b7560b")
+		(property "Reference" "R6"
+			(at 130.81 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 130.81 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 127 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66489214-60ab-4dec-9363-027d8f52e250")
+		)
+		(pin "2"
+			(uuid "c448faef-542e-42d0-b4eb-7f2e9e809da9")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:Q_NPN_CBE")
+		(at 200.66 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f5709a0-8c6c-4e0e-a0a1-b26ef593ec8a")
+		(property "Reference" "Q2"
+			(at 204.47 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC547B"
+			(at 204.47 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 200.66 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "459de6b6-311b-429f-8779-a5a948d89a56")
+		)
+		(pin "2"
+			(uuid "c08c1a32-fc8d-45bc-8a1e-4425a7cd3e1f")
+		)
+		(pin "3"
+			(uuid "e3b8f870-c9a4-483d-bc8e-b8d5f130965c")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 190.5 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "541908ea-ab3a-4025-8a62-5a3010f36eb0")
+		(property "Reference" "R8"
+			(at 194.31 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 194.31 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 190.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06b3266a-8c07-4723-a80d-c102600591c3")
+		)
+		(pin "2"
+			(uuid "6fb0cb3f-a788-4f8b-94e4-b5318924f64c")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 139.7 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c79d2bf-1886-4d7b-8782-4bdf302e159d")
+		(property "Reference" "R7"
+			(at 143.51 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 143.51 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 139.7 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83546f6f-89f2-4634-ad3d-5be96f828477")
+		)
+		(pin "2"
+			(uuid "0f354f54-eb9e-4637-afdc-fe632e168c52")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:LED")
+		(at 127 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68968778-0290-43a5-93c3-e837261cd6f3")
+		(property "Reference" "D2"
+			(at 130.81 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED green 5mm"
+			(at 130.81 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 127 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8b0fe216-471b-4564-a8d8-281d11809784")
+		)
+		(pin "1"
+			(uuid "e160632b-925d-457e-9aa1-c73ea0f402b8")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:LED")
+		(at 139.7 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6bc81f15-ce18-4015-9b70-ea0068a0fa6e")
+		(property "Reference" "D3"
+			(at 143.51 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED blue 5mm"
+			(at 143.51 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "61d6ca1f-4432-4e36-b459-52e0df0dfdfc")
+		)
+		(pin "1"
+			(uuid "9c982e55-38e9-4b0d-8f05-26f88e571e92")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:LED")
+		(at 190.5 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72a78597-5143-4e10-8f7e-813d202882d3")
+		(property "Reference" "D4"
+			(at 194.31 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED yellow 5mm"
+			(at 194.31 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 190.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f09be6e6-4564-41e9-a943-b798d937c782")
+		)
+		(pin "1"
+			(uuid "f48e418a-dd99-4da3-be69-911e533f9cbe")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:LED")
+		(at 114.3 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72edd675-065d-4839-aa62-193c3bcb4721")
+		(property "Reference" "D1"
+			(at 118.11 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED red 5mm"
+			(at 118.11 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1e7e89bd-f6b3-4142-b2a3-46792f162c57")
+		)
+		(pin "1"
+			(uuid "a8803743-9a21-4f3f-aa95-f84b46593312")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 175.26 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7398cb8b-d0da-44b1-815d-40458455605a")
+		(property "Reference" "R4"
+			(at 179.07 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22k"
+			(at 179.07 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 175.26 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5baa614d-183d-4808-8d86-b647f31887fa")
+		)
+		(pin "2"
+			(uuid "c7ab18e0-5af1-4484-8ec6-e7a66d690968")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:Q_NPN_CBE")
+		(at 137.16 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85ed39bc-1245-4f6e-8a95-96eb477413a2")
+		(property "Reference" "Q1"
+			(at 140.97 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC547B"
+			(at 140.97 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 137.16 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "575e8623-6407-4a5c-bd44-86553dc69d52")
+		)
+		(pin "2"
+			(uuid "8ec89744-92d9-4ee0-8f95-51bc12269320")
+		)
+		(pin "3"
+			(uuid "b59052b3-79dd-48a7-8745-367d03984f69")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 114.3 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8d605dd9-3b5e-45f4-a4f5-fb2d8f803a22")
+		(property "Reference" "R5"
+			(at 118.11 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 118.11 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 114.3 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c08fb011-8390-4642-bbb2-94b88204b5a3")
+		)
+		(pin "2"
+			(uuid "1746e2fb-d58b-4108-8388-998a814bf372")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:C_Pol")
+		(at 175.26 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97990932-e788-48c8-8faf-135c442e3da4")
+		(property "Reference" "C2"
+			(at 179.07 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47uF 16V"
+			(at 179.07 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+			(at 175.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9111534-f122-4fd7-b649-ade5fac16f2e")
+		)
+		(pin "2"
+			(uuid "d67d173f-3a88-4111-a0d1-37f7eb9f8d77")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:USB_C_Power")
+		(at 30.48 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a744e6f7-fb61-4108-96b2-46ed52d8c366")
+		(property "Reference" "J1"
+			(at 34.29 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "USB Type-C (power)"
+			(at 34.29 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+			(at 30.48 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A4"
+			(uuid "021c8be7-4945-4438-8be0-e5f3b56951ed")
+		)
+		(pin "A5"
+			(uuid "c47b4274-6ce9-4bc9-bded-0644f794902d")
+		)
+		(pin "B5"
+			(uuid "04165b46-597a-41bd-a053-fcb8a36ecf1f")
+		)
+		(pin "A1"
+			(uuid "de57f9db-5f37-427c-8037-29dd8d0dc96c")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:LED")
+		(at 86.36 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aacda571-7eee-410f-9182-ac2ec8a46f86")
+		(property "Reference" "D7"
+			(at 90.17 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED yellow (star)"
+			(at 90.17 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 86.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "671f404a-5815-4588-a4ea-9ee3470f99c6")
+		)
+		(pin "1"
+			(uuid "bbac7937-7afd-49d7-83d7-f68756166036")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 215.9 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b677ecb5-4421-46d4-8dfe-b66d6ed377ad")
+		(property "Reference" "R10"
+			(at 219.71 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 219.71 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fed3d024-e79c-4642-8e08-b12849d74470")
+		)
+		(pin "2"
+			(uuid "b29a1c16-9e62-4284-b16c-d57ef01f8c94")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 50.8 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c3a55cf4-42b6-4568-931d-d014e6e8db65")
+		(property "Reference" "R1"
+			(at 54.61 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 54.61 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 50.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcb25b9d-ac13-4c75-a748-2c4f718d5fca")
+		)
+		(pin "2"
+			(uuid "d61f289f-26e7-4a8d-8374-984321fcb3fb")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:LED")
+		(at 215.9 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5d5ee3b-0690-4144-9dda-b97aac3dd406")
+		(property "Reference" "D6"
+			(at 219.71 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED green 5mm"
+			(at 219.71 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 215.9 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "99a67c06-82d6-4dac-ad68-92885bca7c11")
+		)
+		(pin "1"
+			(uuid "033699ca-a626-45e2-a61c-db5ccdca86ad")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 154.94 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c77678d3-500e-4959-bb6d-8403b3c73712")
+		(property "Reference" "R3"
+			(at 158.75 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22k"
+			(at 158.75 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 154.94 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be895738-2066-46c1-a994-affccf9f0cea")
+		)
+		(pin "2"
+			(uuid "2d017eba-26d4-42f0-a64e-03af99de5178")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:C_Pol")
+		(at 71.12 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f17daa91-5a90-4648-8ae1-1f589a4c8c81")
+		(property "Reference" "C3"
+			(at 74.93 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF 16V"
+			(at 74.93 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+			(at 71.12 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dede384c-8aac-467f-973e-27c21c86ffc5")
+		)
+		(pin "2"
+			(uuid "48fcb3d1-e55e-48e4-bca7-ed41bce85a36")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 60.96 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f292ce23-782d-4011-aa64-b1b39ff216f4")
+		(property "Reference" "R2"
+			(at 64.77 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 64.77 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 60.96 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4048646a-0f17-4674-a7a4-005e09720c56")
+		)
+		(pin "2"
+			(uuid "e14aeab4-d34a-49dd-a713-e954367d35f8")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:C_Pol")
+		(at 154.94 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb0e67d4-a6f2-4f17-baae-d240a8c30901")
+		(property "Reference" "C1"
+			(at 158.75 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47uF 16V"
+			(at 158.75 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+			(at 154.94 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b2f5646-f7a0-41bf-8424-ad6de7083ad8")
+		)
+		(pin "2"
+			(uuid "372077a1-1325-4faf-a4c4-95a136a012c2")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "yalynka:R")
+		(at 86.36 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fcfeaade-fe94-4797-90dd-a2a915a011bf")
+		(property "Reference" "R11"
+			(at 90.17 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 90.17 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 86.36 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f9dd765-280c-4b23-9a5b-207886b4a584")
+		)
+		(pin "2"
+			(uuid "5b5ddd7d-980a-459e-a578-3e40776f9abd")
+		)
+		(instances
+			(project "yalynka"
+				(path "/302c0d11-bfe5-49d1-9e3e-c7063e03eef0"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
